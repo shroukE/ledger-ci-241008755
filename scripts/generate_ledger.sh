@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-SECRET_KEY=FAKE_TEST_SECRET_DO_NOT_USE
 
 target_dir="${1:-batches}"
 maintainer_id="241008755"
